@@ -2,7 +2,7 @@
 <h3 align="center">AI/ML Trainer · LLM inference, RAG & AI agents · Building in the open</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=Teaching+AI%2FML+to+the+next+generation+of+developers;Building+LLM+apps%2C+RAG+pipelines+and+agents;Learning+LLM+inference+and+optimisation;Preparing+for+Google+Summer+of+Code+2027" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=Teaching+AI%2FML+to+the+next+generation+of+developers;Building+LLM+apps%2C+RAG+pipelines+and+agents;Optimising+LLM+inference%3A+TTFT%2C+KV+cache%2C+quantization;Preparing+for+Google+Summer+of+Code+2027" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -51,6 +51,7 @@
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
 <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
 <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logoColor=white"/>
 <img src="https://img.shields.io/badge/RAG-6E40C9?style=flat-square&logoColor=white"/>
 
@@ -60,6 +61,28 @@
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/>
 <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+
+---
+
+### ⚡ LLM inference & context engineering
+
+**🟢 Hands-on**
+
+| Area | What I work with |
+|---|---|
+| **Inference performance** | Measuring latency (TTFT, tokens per second, end-to-end response time) and applying quantization (INT8 / INT4) to run an offline multilingual tutor on local hardware |
+| **Local LLMs** | Running and serving open models with Ollama and Hugging Face Transformers |
+| **Context engineering** | Prompt design · RAG pipelines (chunking, embeddings, vector stores, retrieval) · context window management · structured outputs with JSON mode + Pydantic validation and retry |
+| **Tools & agents** | Tool use with MCP · LangChain / LangGraph agents |
+| **Evaluation** | LLM evaluation with DeepEval · precision / recall / F1 · pytest |
+
+**🟡 Learning now**
+
+| Area | Topics |
+|---|---|
+| **Serving engines** | vLLM (PagedAttention, continuous batching, prefix caching) · OpenVINO GenAI · llama.cpp |
+| **Decode optimisation** | KV cache management · speculative decoding · TPOT / inter-token latency · throughput vs latency under load |
+| **Systems** | How prefill and decode use the GPU and CPU differently · memory bandwidth limits · benchmarking LLM serving |
 
 ---
 
