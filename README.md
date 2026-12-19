@@ -5,6 +5,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=Teaching+AI%2FML+to+the+next+generation+of+developers;Building+LLM+apps%2C+RAG+pipelines+and+agents;Learning+LLM+inference+and+optimisation;Preparing+for+Google+Summer+of+Code+2027" alt="Typing intro" />
 </p>
 
+<p align="center">
+  <a href="https://vikrammuniswami.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+</p>
+
 ---
 
 ### 🧑‍💻 About me
@@ -24,7 +28,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | **School Attendance Monitoring App** 🔒 | Production app used by teachers across 20 schools: geofenced clock-in/out, marks entry, leave management, Excel/PDF reports and scheduled jobs. Also packaged as an Android app | FastAPI · PostgreSQL · React · Tailwind · Capacitor · Render · Vercel |
-| [**Notes-to-Quiz**](https://github.com/muniswamivikram123/notes-to-quiz) | Turns study notes into interactive quizzes with an LLM. Full-stack app with user accounts, a PostgreSQL database and cloud deployment | FastAPI · PostgreSQL · Groq (gpt-oss-20b) · React · Clerk · Render · Vercel |
+| [**Notes-to-Quiz**](https://github.com/muniswamivikram123/notes-to-quiz) | Turns study notes into interactive quizzes with an LLM. Full-stack app with user accounts, a PostgreSQL database and cloud deployment. [Live demo](https://notes-to-quiz-iota.vercel.app) | FastAPI · PostgreSQL · Groq (gpt-oss-20b) · React · Clerk · Render · Vercel |
 | [**AI-Powered Mystery Puzzle Game**](https://github.com/muniswamivikram123/AI-POWERED-MYSTERY-PUZZLE-GAME) | A detective game where an LLM generates mysteries that teach real forensic reasoning | Python · LLM · SQLite · React |
 | [**RAG over documents with DeepSeek**](https://github.com/muniswamivikram123/LLM_project_Deepseek_RAG_oprimization) | Chat with your PDFs: document parsing, embeddings, a vector store and an LLM answering from retrieved context | LangChain · Chroma · Hugging Face embeddings · Groq · Streamlit |
 | [**Image Processing with OpenCV**](https://github.com/muniswamivikram123/imageProcessing-openCV) | 15 hands-on notebooks covering core OpenCV techniques, used in my teaching | Python · OpenCV · Jupyter |
